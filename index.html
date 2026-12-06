@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="JFA Digital Shop — modular storefront and asset registry blueprint.">
+  <title>JFA Digital Shop</title>
+  <link rel="icon" type="image/svg+xml" href="jfa.svg">
+  <link rel="stylesheet" href="jfa.css">
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home"><img src="jfa.svg" alt="JFA mark"><span>JFA Digital Shop</span></a>
+  <nav class="navlinks" aria-label="Main navigation"><a href="#shop">Shop</a><a href="#registry">Asset Registry</a><a href="#communication">Contact</a><a href="#blueprint">Blueprint</a></nav>
+</div></header>
+<main id="home">
+  <section class="hero"><div class="wrap hero-grid">
+    <div><div class="eyebrow">Jahk · Version 0.0</div><h1>A modular digital shop, ready to take shape.</h1>
+      <p class="lead">A starter storefront blueprint bringing catalogue presentation, an asset manifest registry and a free-first communication pathway into one lightweight website.</p>
+      <a class="btn" href="#shop">Explore sample shop</a> <a class="btn secondary" href="#blueprint">View blueprint</a>
+    </div>
+    <img class="hero-art" src="jfa.png" alt="JFA Digital Shop identity">
+  </div></section>
+
+  <section id="shop"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Storefront module</div><h2>Sample catalogue</h2><p class="muted">Demonstration records only — replace with approved products and services.</p></div></div>
+    <div class="toolbar"><input class="field" id="productSearch" type="search" placeholder="Search sample items" aria-label="Search sample items">
+      <select class="field" id="categoryFilter" aria-label="Filter category"><option value="all">All categories</option><option>Digital</option><option>Assets</option><option>Services</option></select></div>
+    <div class="cards" id="productGrid" aria-live="polite"></div>
+  </div></section>
+
+  <section id="registry"><div class="wrap two">
+    <div><div class="eyebrow">Asset manifest registry</div><h2>Every asset has an identity.</h2><p class="muted">The companion <code>jfa.json</code> records asset IDs, relative paths, MIME types, roles and implementation status. It is a starter manifest, not a live media-storage service.</p></div>
+    <div class="card"><h3>Included assets</h3><ul><li><code>jfa.svg</code> — vector identity</li><li><code>jfa.png</code> — raster identity</li><li><code>jfa.css</code> — responsive styling</li><li><code>jfa.js</code> — browser interactions</li><li><code>jfa.json</code> — project and asset manifest</li></ul></div>
+  </div></section>
+
+  <section id="communication"><div class="wrap two">
+    <div class="panel"><div class="eyebrow">Free-first communication</div><h2>Start with simple contact routes.</h2><p>Use ordinary email links and manually configured messaging links first. A real contact form needs an authorised form endpoint or communication provider before it can deliver messages.</p><p><strong>Admin contact:</strong> To be supplied during implementation.</p></div>
+    <div class="card"><h3>Enquiry form preview</h3><form id="contactForm">
+      <input name="name" placeholder="Your name" autocomplete="name" required>
+      <input name="email" type="email" placeholder="Your email" autocomplete="email" required>
+      <textarea name="message" placeholder="How can JFA help?" required></textarea>
+      <button class="btn" type="submit">Validate enquiry</button><p id="formStatus" class="muted" role="status"></p>
+    </form></div>
+  </div></section>
+
+  <section id="blueprint"><div class="wrap">
+    <div class="eyebrow">Interactive design blueprint</div><h2>Implementation stages</h2>
+    <div class="cards">
+      <article class="card"><span class="tag">Stage 0</span><h3>Identity & deployment</h3><p class="muted">Confirm shop identity, GitHub repository, Cloudflare Pages project and public entry page.</p></article>
+      <article class="card"><span class="tag">Stage 1</span><h3>Admin configuration</h3><p class="muted">Supply owner details, approved contact channels, currency, location and catalogue rules. Keep secrets off the public frontend.</p></article>
+      <article class="card"><span class="tag">Stage 2</span><h3>Catalogue & assets</h3><p class="muted">Replace sample products, assign asset IDs, upload approved media and maintain the JSON manifest.</p></article>
+      <article class="card"><span class="tag">Stage 3</span><h3>Communication pipeline</h3><p class="muted">Choose a free-first contact route, test delivery and document any provider limits or costs.</p></article>
+      <article class="card"><span class="tag">Stage 4</span><h3>Operations & security</h3><p class="muted">Add authenticated administration, data handling, backups and operational monitoring before production use.</p></article>
+      <article class="card"><span class="tag">Not enabled</span><h3>Payments & live inventory</h3><p class="muted">No checkout, payment processing, customer database or live stock control is included in this prototype.</p></article>
+    </div>
+    <p class="notice" style="margin-top:18px">Prototype boundary: this package is a static frontend blueprint. It does not collect or transmit personal data, process payments, authenticate administrators or send messages.</p>
+  </div></section>
+</main>
+<footer><div class="wrap">JFA Digital Shop · Version 0.0 · <span id="year"></span> · Design blueprint</div></footer>
+<script src="jfa.js" defer></script>
+</body></html>
