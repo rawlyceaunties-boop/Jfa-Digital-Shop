@@ -1,0 +1,77 @@
+{
+  "title": "JFA Digital Shop Interactive Design Blueprint",
+  "version": "0.0",
+  "states": [
+    {
+      "id": "JFA_HOME",
+      "status": "prototype",
+      "outputs": [
+        "storefront landing page",
+        "navigation"
+      ]
+    },
+    {
+      "id": "JFA_CATALOGUE",
+      "status": "prototype",
+      "outputs": [
+        "sample cards",
+        "search",
+        "category filter"
+      ]
+    },
+    {
+      "id": "JFA_ASSET_REGISTRY",
+      "status": "blueprint",
+      "outputs": [
+        "asset manifest",
+        "SVG and PNG identity"
+      ]
+    },
+    {
+      "id": "JFA_COMMUNICATION",
+      "status": "demo_only",
+      "outputs": [
+        "validated enquiry form",
+        "communication integration placeholder"
+      ]
+    },
+    {
+      "id": "JFA_ADMIN",
+      "status": "not_configured",
+      "outputs": [
+        "admin detail input requirements"
+      ]
+    },
+    {
+      "id": "JFA_OPERATIONS",
+      "status": "planned",
+      "outputs": [
+        "security",
+        "maintenance",
+        "future payment and inventory integration"
+      ]
+    }
+  ],
+  "transitions": [
+    [
+      "JFA_HOME",
+      "JFA_CATALOGUE"
+    ],
+    [
+      "JFA_HOME",
+      "JFA_ASSET_REGISTRY"
+    ],
+    [
+      "JFA_HOME",
+      "JFA_COMMUNICATION"
+    ],
+    [
+      "JFA_COMMUNICATION",
+      "JFA_ADMIN"
+    ],
+    [
+      "JFA_ADMIN",
+      "JFA_OPERATIONS"
+    ]
+  ]
+}
